@@ -1,0 +1,547 @@
+/*
+    HTML Final Exam
+    GS Specialty Foods
+    External Style Sheet
+*/
+
+/* =================================
+   General Page Styles
+   ================================= */
+
+body {
+    background-color: #e8a8b8;
+    color: #30282b;
+    font-family: Arial, sans-serif;
+    font-size: 1em;
+    margin: 0;
+    padding: 20px;
+}
+
+#wrapper {
+    width: 1000px;
+    margin: 0 auto;
+    background-color: #fff5e8;
+    box-shadow: 0 0 15px #b77b8c;
+}
+
+h1 {
+    color: #fbe5eb;
+    font-size: 2.5em;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    color: #a64d65;
+    font-size: 1.8em;
+}
+
+h3 {
+    color: #a64d65;
+    font-size: 1.3em;
+}
+
+p {
+    line-height: 1.6;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid #e8a8b8;
+    margin: 25px 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+.clear {
+    clear: both;
+}
+
+.center {
+    text-align: center;
+}
+
+.highlight {
+    color: #a64d65;
+    font-weight: bold;
+}
+
+/* =================================
+   Header and Banner
+   ================================= */
+
+header {
+    background-color: #30282b;
+    text-align: center;
+}
+
+header img {
+    display: block;
+    width: 1000px;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* =================================
+   Navigation
+   ================================= */
+
+nav {
+    background-color: #a64d65;
+    padding: 15px 0;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 25px;
+}
+
+/* =================================
+   Link Styles
+   ================================= */
+
+a:link {
+    color: #a64d65;
+    text-decoration: none;
+}
+
+a:visited {
+    color: #805269;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #d47796;
+    text-decoration: underline;
+}
+
+nav a:link {
+    color: #fff5e8;
+    text-decoration: none;
+}
+
+nav a:visited {
+    color: #fbe5eb;
+    text-decoration: underline;
+}
+
+nav a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.menuButton {
+    display: inline-block;
+    background-color: #a64d65;
+    padding: 12px 25px;
+    border-radius: 5px;
+    margin: 15px 0;
+}
+
+a.menuButton:link,
+a.menuButton:visited {
+    color: #fff5e8;
+}
+
+a.menuButton:hover {
+    background-color: #805269;
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* =================================
+   Home Page
+   ================================= */
+
+#intro {
+    float: left;
+    width: 600px;
+    padding: 25px;
+}
+
+#visit {
+    float: right;
+    width: 260px;
+    background-color: #fbe5eb;
+    padding: 20px;
+    margin: 25px;
+    border-radius: 8px;
+}
+
+#featured {
+    clear: both;
+    padding: 25px;
+    text-align: center;
+}
+
+.food {
+    float: left;
+    width: 420px;
+    margin: 15px 25px;
+    text-align: center;
+}
+
+.food img {
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* =================================
+   About Page
+   ================================= */
+
+#about {
+    padding: 30px;
+}
+
+#about h2 {
+    text-align: center;
+    font-size: 2em;
+}
+
+.aboutSection {
+    padding: 20px;
+    overflow: auto;
+}
+
+.leftImage {
+    float: left;
+    margin: 0 25px 15px 0;
+}
+
+.rightImage {
+    float: right;
+    margin: 0 0 15px 25px;
+}
+
+.leftImage,
+.rightImage {
+    width: 250px;
+}
+
+img.leftImage,
+img.rightImage,
+.leftImage img,
+.rightImage img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+figcaption {
+    text-align: center;
+    font-style: italic;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+
+blockquote {
+    background-color: #fbe5eb;
+    border-left: 5px solid #a64d65;
+    padding: 20px;
+    margin: 25px;
+    font-style: italic;
+    text-align: center;
+}
+
+mark {
+    background-color: #fbe5eb;
+    color: #a64d65;
+    padding: 5px;
+}
+
+/* =================================
+   Restaurant Video
+   ================================= */
+
+#restaurantVideo {
+    clear: both;
+    text-align: center;
+    background-color: #fbe5eb;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 8px;
+}
+
+#restaurantVideo video {
+    display: block;
+    margin: 0 auto;
+    width: 270px;
+    height: 480px;
+    object-fit: contain;
+    border-radius: 8px;
+    border: 3px solid #a64d65;
+}
+
+/* =================================
+   Dinner Menu Page
+   ================================= */
+
+#dinnerMenu {
+    padding: 30px;
+}
+
+#dinnerMenu > h2 {
+    text-align: center;
+    font-size: 2em;
+}
+
+.menuLinks {
+    background-color: #fbe5eb;
+    padding: 20px;
+    margin: 20px 0;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.menuCategory {
+    clear: both;
+    margin: 30px 0;
+}
+
+.menuCategory h2 {
+    background-color: #a64d65;
+    color: #fff5e8;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.menuItem {
+    clear: both;
+    background-color: #fbe5eb;
+    padding: 20px;
+    margin: 20px 0 25px;
+    border-radius: 8px;
+    overflow: auto;
+}
+
+.menuItem img {
+    float: left;
+    width: 220px;
+    height: 200px;
+    margin-right: 25px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.menuItem h3 {
+    margin-top: 5px;
+}
+
+.price {
+    color: #a64d65;
+    font-size: 1.2em;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+/* =================================
+   Gallery Page
+   ================================= */
+
+#gallery {
+    padding: 30px;
+}
+
+#gallery h2 {
+    text-align: center;
+    font-size: 2em;
+}
+
+.galleryTable {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fbe5eb;
+    margin: 25px auto;
+}
+
+.galleryTable th {
+    background-color: #a64d65;
+    color: #fff5e8;
+    font-size: 1.5em;
+    padding: 15px;
+    border: 2px solid #e8a8b8;
+}
+
+.galleryTable td {
+    width: 33.33%;
+    padding: 15px;
+    text-align: center;
+    vertical-align: top;
+    border: 2px solid #e8a8b8;
+}
+
+.galleryTable td[colspan="3"] {
+    width: auto;
+}
+
+.galleryTable img {
+    width: 220px;
+    height: 200px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.galleryTable h3 {
+    color: #a64d65;
+    margin-bottom: 5px;
+}
+
+.galleryTable p {
+    text-align: left;
+    padding: 10px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* =================================
+   Contact Page
+   ================================= */
+
+#contact {
+    padding: 30px;
+}
+
+#contact h2 {
+    text-align: center;
+    font-size: 2em;
+}
+
+#restaurantPhotos {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#restaurantPhotos img {
+    width: 240px;
+    height: 200px;
+    margin: 5px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+#contactInfo {
+    float: left;
+    width: 300px;
+    padding: 15px;
+}
+
+#contactInfo li {
+    margin-bottom: 10px;
+}
+
+#newsletter {
+    float: right;
+    width: 540px;
+    background-color: #fbe5eb;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+/* =================================
+   Newsletter Form
+   ================================= */
+
+fieldset {
+    border: 2px solid #e8a8b8;
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend {
+    color: #a64d65;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+label {
+    color: #30282b;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="number"] {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #a64d65;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 1em;
+    box-sizing: border-box;
+    background-color: #fff5e8;
+    color: #30282b;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin: 8px;
+    accent-color: #a64d65;
+}
+
+input[type="submit"] {
+    display: block;
+    width: 100%;
+    background-color: #a64d65;
+    color: #fff5e8;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #805269;
+}
+
+/* =================================
+   Footer
+   ================================= */
+
+footer {
+    clear: both;
+    background-color: #30282b;
+    color: #fff5e8;
+    text-align: center;
+    padding: 25px;
+}
+
+footer address {
+    font-style: normal;
+    line-height: 1.6;
+}
+
+footer p {
+    margin-bottom: 0;
+}
+
+footer a:link {
+    color: #fff5e8;
+}
+
+footer a:visited {
+    color: #e8a8b8;
+}
+
+footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
